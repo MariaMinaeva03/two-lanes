@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Lanes — Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="store-page">
+
+  <header class="site-header">
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="live.html">LIVE</a></li>
+        <li><a href="sheet-music.html">SHEET MUSIC</a></li>
+        <li><a href="store.html" class="active">STORE</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <a href="index.html" class="logo">TWO LANES</a>
+
+    <div class="socials">
+      <a href="https://www.instagram.com/wearetwolanes/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.youtube.com/c/TWOLANES" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="https://twitter.com/wearetwolanes" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      <a href="https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k?si=InCcYDImSOC8l886PxrbjQ" target="_blank" rel="noopener" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+      <a href="https://music.apple.com/gb/artist/two-lanes/1336614616" target="_blank" rel="noopener" aria-label="Apple Music"><i class="fa-brands fa-itunes-note"></i></a>
+      <a href="https://www.tiktok.com/@twolanesmusic" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+  </header>
+
+  <main class="store-content">
+
+    <div class="store-head">
+      <h1 class="store-title">PRODUCTS</h1>
+      <a href="checkout.html" class="store-cart-top" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="store-cart-badge" id="cartBadge">0</span>
+      </a>
+    </div>
+
+    <div class="store-toolbar">
+      <div class="store-filters">
+        <span class="filter-label">Filter:</span>
+
+        <div class="filter-dropdown" id="availabilityFilter">
+          <button class="filter-btn" type="button" aria-expanded="false">
+            <span>Availability</span>
+            <span class="filter-arrow"></span>
+          </button>
+
+          <div class="filter-popover">
+            <p class="filter-popover-title">0 selected</p>
+            <label class="filter-check">
+              <input type="checkbox" value="in-stock" class="stock-check">
+              <span>In stock (1)</span>
+            </label>
+            <label class="filter-check">
+              <input type="checkbox" value="out-of-stock" class="stock-check">
+              <span>Out of stock (1)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown" id="priceFilter">
+          <button class="filter-btn" type="button" aria-expanded="false">
+            <span>Price</span>
+            <span class="filter-arrow"></span>
+          </button>
+
+          <div class="filter-popover filter-popover--price">
+            <p class="filter-popover-title">The highest price is $35.00</p>
+            <div class="price-inputs">
+              <label class="price-field">
+                <span>$</span>
+                <input type="number" id="priceFrom" placeholder="From" min="0">
+              </label>
+              <label class="price-field">
+                <span>$</span>
+                <input type="number" id="priceTo" placeholder="To" min="0">
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-toolbar-right">
+        <span class="store-count" id="productCount">2 products</span>
+      </div>
+    </div>
+
+    <div class="store-grid" id="productGrid">
+
+      <a class="product-card" href="product.html?id=vinyl-1" data-price="30" data-stock="out-of-stock">
+        <div class="product-image">
+          <img src="media/A Part Of Us Vinyl1.avif" alt="A Part Of Us Vinyl">
+        </div>
+        <h3 class="product-name">A Part Of Us Vinyl [PRE-ORDER]</h3>
+        <p class="product-price">$30.00 USD</p>
+      </a>
+
+      <a class="product-card" href="product.html?id=vinyl-2" data-price="35" data-stock="in-stock">
+        <div class="product-image">
+          <img src="media/NO FEELING IS FINAL1.avif" alt="NO FEELING IS FINAL Vinyl">
+        </div>
+        <h3 class="product-name">NO FEELING IS FINAL Vinyl</h3>
+        <p class="product-price">$35.00 USD</p>
+      </a>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
